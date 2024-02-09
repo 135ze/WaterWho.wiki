@@ -1,1 +1,1 @@
-GitHub is a great tool for keeping organized, so hopefully you can bear with me to try following my guidelines 😄 
+GitHub is a great tool for keeping organized, so hopefully you can bear with me and try your best to follow these guidelines 😄 
