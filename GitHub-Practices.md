@@ -1,0 +1,1 @@
+GitHub is a great tool for keeping organized, so hopefully you can bear with me to try following my guidelines 😄 
