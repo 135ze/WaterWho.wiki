@@ -30,10 +30,13 @@ React tsx pages with Bootstrap styling
 
 # Creating pages
 The names of the routes are the same as the name of the folder. So from today, the whatever folder was created with an exact copy of the page.tsx in our home page, so then localhost:3000/whatever renders the html from that page.tsx.
+
 IMPORTANT: MAKE SURE 'use client' IS AT THE TOP OF EACH PAGE because of client-side rendering 👍
 Just copy the other page.tsx files’ set-up
 The default function should have a different name as good style but it’s not necessary (as demonstrated by ansh renaming Home to whatever and nothing breaking)
+
 ALSO IMPORTANT (but not bold-worthy important): when importing api, make sure it’s ~/trpc/react bc it has hurt ansh before 😢
+
 MORE IMPORTANT: use square brackets for the folder name (like [id]) for the behaviour of routes that aren’t defined, so we can follow the same format for user profiles and stuff
 
 # Routing Syntax
