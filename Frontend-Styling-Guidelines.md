@@ -41,5 +41,9 @@ Welcome to the UI Style Guide for WaterWho! This guide serves as a reference for
 * Please try to adhere to Figma as closely as possible: https://www.figma.com/file/GdjzuIDv6gOH1flBQycwse/WaterWho%3F?type=design&node-id=214-188&mode=design&t=8bYbHLAmWG3q8ls5-0
 * Note: Figma css properties tab shows `ABSOLUTE` positioning and sizing. Do not copy paste those styles in, as we need styling to be dynamic.  However, colours (hex codes) and relative sizing should still follow Figma design
 
-
+### In the future:
+***
+Please be mindful that these are features we want in the future, so structure the code accordingly!
+* Media queries & breakpoints, especially for `mobile view` and `small screen sizes`
+* Dark theme/seasonal themes
 
