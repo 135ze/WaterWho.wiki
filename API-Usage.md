@@ -7,3 +7,6 @@ upsertProfile:
 
 getProfile:
 - Retrieves a profile.
+
+getMatches:
+- Retrieves people who have accepted a user's application (and/or users who they have accepted)
