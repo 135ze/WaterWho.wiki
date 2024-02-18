@@ -24,6 +24,8 @@ example:
 const func = api.post.setElo.useMutation().mutate;
 func({text: champsDB[player] ?? "", elo: newWinnerEloPlayer});
 
+-------------------------------------------------------------------------------------------
+
 # APIs that can be called
 (check server/routes for specific implementations)
 
