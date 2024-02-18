@@ -1,4 +1,4 @@
-## syntax for calling api endpoints:
+## Syntax for calling api endpoints:
 
 There are two types of endpoints we are mainly using. Queries and Mutations:
 
