@@ -17,11 +17,15 @@ example:
 Mutations allow you to edit and create data in database:
 
 Syntax:
+
 `const func = api.router.endpointName.useMutation().mutate;`
+
 `func({information required});`
 
 example:
+
 `const func = api.post.setElo.useMutation().mutate;`
+
 `func({text: champsDB[player] ?? "", elo: newWinnerEloPlayer});`
 
 -------------------------------------------------------------------------------------------
