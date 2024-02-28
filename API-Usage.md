@@ -7,10 +7,10 @@ There are two types of endpoints we are mainly using. Queries and Mutations:
 Queries retrieve data:
 
 Syntax:
-const val = `api.route.endpointName.useQuery().data`
+`const val = api.route.endpointName.useQuery().data`
 
 example:
-const val = `api.post.getMany.useQuery().data`
+`const val = api.post.getMany.useQuery().data`
 
 -------------------------------------------------------------------------------------------
 
