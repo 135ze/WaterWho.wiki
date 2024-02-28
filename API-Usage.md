@@ -7,22 +7,22 @@ There are two types of endpoints we are mainly using. Queries and Mutations:
 Queries retrieve data:
 
 Syntax:
-const val = api.route.endpointName.useQuery().data
+const val = `api.route.endpointName.useQuery().data`
 
 example:
-const val = api.post.getMany.useQuery().data
+const val = `api.post.getMany.useQuery().data`
 
 -------------------------------------------------------------------------------------------
 
 Mutations allow you to edit and create data in database:
 
 Syntax:
-const func = api.router.endpointName.useMutation().mutate;
-func({information required});
+`const func = api.router.endpointName.useMutation().mutate;`
+`func({information required});`
 
 example:
-const func = api.post.setElo.useMutation().mutate;
-func({text: champsDB[player] ?? "", elo: newWinnerEloPlayer});
+`const func = api.post.setElo.useMutation().mutate;`
+`func({text: champsDB[player] ?? "", elo: newWinnerEloPlayer});`
 
 -------------------------------------------------------------------------------------------
 
