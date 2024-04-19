@@ -12,6 +12,7 @@ Try to name your branch something related to the change you are making, preferab
 1. `git checkout <branch_name>`
 2. `git fetch origin`
 3. `git merge master`
+
 Then, VSCode's `Source Control` tab should show the conflicting files in the top of the tab, which you can open, then choose `Resolve in Merge Editor` to fix. You can then push up your changes to your branch!
 
 # Pull Requests
@@ -25,6 +26,7 @@ Front-End:
 * jason
 * jesse
 * sophia
+
 Back-End:
 * sophia
 * ansh
