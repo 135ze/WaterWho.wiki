@@ -6,7 +6,7 @@ Hey devs! Here's the general workflow I'm hoping we can stick to:
 3. Once you've submit a PR (see [Github Practices](https://github.com/135ze/WaterWho/wiki/GitHub-Practices) page), move it into `In review`! You can tag other devs to review your changes. You can also attach the PR to the issue.
 
 # reviewing changes
-Please review for bare minimum code style and clarity! Preferably more but that's ok. See [Github Practices (https://github.com/135ze/WaterWho/wiki/GitHub-Practices).
+Please review for bare minimum code style and clarity! Preferably more but that's ok. See [Github Practices] (https://github.com/135ze/WaterWho/wiki/GitHub-Practices).
 
 # after approval
 You're done! After the PR is approved, the dev that made the PR can merge it into `main`. Then, the issue can be moved into `Done`, and closed.
