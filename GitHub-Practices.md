@@ -9,7 +9,7 @@ Try to name your branch something related to the change you are making, preferab
 ![image](https://github.com/135ze/WaterWho/assets/91142355/e0e22b12-3709-4d7b-a71f-0effa3efb441)
 
 ## Resolving merge conflicts
-1. `git checkout `branch_name`
+1. `git checkout <branch_name>`
 2. `git fetch origin`
 3. `git merge master`
 Then, VSCode's `Source Control` tab should show the conflicting files in the top of the tab, which you can open, then choose `Resolve in Merge Editor` to fix. You can then push up your changes to your branch!
