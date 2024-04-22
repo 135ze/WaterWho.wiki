@@ -29,7 +29,9 @@ React tsx pages with Bootstrap styling
 - Sometimes if the page freezes while in dev mode, do ctrl + c to force it to compile or something. Blame ansh for setting up some auth or something idk
 
 # Creating pages
-The names of the routes are the same as the name of the folder. So from today, the whatever folder was created with an exact copy of the page.tsx in our home page, so then localhost:3000/whatever renders the html from that page.tsx.
+The names of the routes are the same as the name of the folder. 
+
+If a `route` folder contains a page.tsx, then localhost:3000/route renders the html from that page.tsx.
 
 IMPORTANT: MAKE SURE 'use client' IS AT THE TOP OF EACH PAGE because of client-side rendering 👍
 Just copy the other page.tsx files’ set-up
